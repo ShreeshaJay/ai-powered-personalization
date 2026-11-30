@@ -2,6 +2,8 @@
 
 This repository contains the working drafts, code examples, diagrams, and research literature for the book **"AI-Powered Personalization: An Industry Guide to Building Recommender Systems at Scale"** authored by Shreesha Jagadeesh.
 
+**Read the complete book:** [AI-Powered Personalization (PDF)](AI-Powered-Personalization.pdf). First complete edition, November 2026. Chapters 1 to 16 and Appendices A to D.
+
 ## Context for this book
 
 I have been in Machine Learning for nearly a decade. For the last 4+ years, I have been leading ML teams building ML/AI models at Best Buy focused on Recommender Systems, Adtech, Personalization, and Marketing use cases. My contribution as a leader spans both ML Science (algorithm development) and ML Engineering (building out the overall systems). At Best Buy, I am responsible for customer-facing models that serve 100+ million users annually.
@@ -101,4 +103,4 @@ If you'd like early access to the chapters, please email me directly or open an 
 
 ---
 
-*Book publication is planned via self-publishing channels (Gumroad / Leanpub). A free online version may be offered in the future.*
+*The complete edition is the PDF linked at the top of this page. A Gumroad or Leanpub edition may follow.*
