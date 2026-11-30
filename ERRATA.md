@@ -1,6 +1,6 @@
 # Errata
 
-Errata, 2026-11-10, updated 2026-11-29. Applies to chapters published before the date of each correction; corrected in the republished Chapters 1 (2026-11-18), 4, 5, 6, 7, 8 (again 2026-11-29), 9 (2026-11-29), 10 (again 2026-11-18, 2026-11-28, and 2026-11-29), 11 (2026-11-29), 12 (2026-11-23), 14 and 16, and Appendix A (2026-11-18, again 2026-11-23).
+Errata, 2026-11-10, updated 2026-11-29. Applies to chapters published before the date of each correction; corrected in the republished Chapters 1 (2026-11-18), 4, 5, 6, 7, 8 (again 2026-11-29), 9 (2026-11-29), 10 (again 2026-11-18, 2026-11-28, and 2026-11-29), 11 (2026-11-29), 12 (2026-11-23), 14, 15 (2026-11-29), and 16, and Appendix A (2026-11-18, again 2026-11-23).
 
 ## Chapter 1: Introduction to Recommender Systems
 
@@ -62,6 +62,10 @@ Errata, 2026-11-10, updated 2026-11-29. Applies to chapters published before the
 ## Chapter 14: Latency Optimization
 
 - **Section 14.9.3.** The opening paragraph now states that Chapter 13's orchestrator already skips a stage when too little budget remains for it. This section treats that skip as the ladder's first level, adds triggers based on load, and measures what each level costs in quality.
+
+## Chapter 15: Monitoring, Reliability, and Retraining
+
+- **Section 15.11 (2026-11-29).** The silent-failure exercise no longer states how pooled AUC, calibration, per-user ranking, and group AUC responded. The design notes record those comparisons for user-level and item-level feature corruption.
 
 ## Chapter 16: Experimentation and Bandits
 
