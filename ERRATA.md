@@ -1,12 +1,16 @@
 # Errata
 
-Errata, 2026-11-10, updated 2026-12-02. Applies to chapters published before the date of each correction; corrected in the republished Chapters 1 (2026-11-18), 4, 5, 6, 7, 8 (again 2026-11-29, and 2026-12-02), 9 (2026-11-29), 10 (again 2026-11-18, 2026-11-28, 2026-11-29, and 2026-12-02), 11 (2026-11-29, and 2026-12-02), 12 (2026-11-23), 14, 15 (2026-11-29), and 16, and Appendix A (2026-11-18, again 2026-11-23).
+Errata, 2026-11-10, updated 2026-12-03. Applies to chapters published before the date of each correction; corrected in the republished Chapters 1 (2026-11-18), 2 (2026-12-03), 4, 5 (2026-12-03), 6 (2026-12-03), 7 (2026-12-03), 8 (again 2026-11-29, and 2026-12-02), 9 (2026-11-29), 10 (again 2026-11-18, 2026-11-28, 2026-11-29, 2026-12-02, and 2026-12-03), 11 (2026-11-29, 2026-12-02, and 2026-12-03), 12 (2026-11-23), 14, 15 (2026-11-29), and 16, and Appendix A (2026-11-18, again 2026-11-23).
 
 ## Chapter 1: Introduction to Recommender Systems
 
 - **Figure 1.2.** The caption cites Grainger et al. (2024), AI-Powered Search. That book is now in the References: Grainger, T., Turnbull, D., and Irwin, M. (2024). AI-Powered Search. Manning.
 - **Section 1.7.** The roadmap sentence for Chapter 12 now says the chapter explores generative AI for recommender systems, including large language models and models trained on behavior sequences.
 - **Section 1.7.** The roadmap sentence for Chapter 15 now covers monitoring, reliability, and retraining, matching the chapter's title.
+
+## Chapter 2: Designing the Multi-Stage Recsys Architecture
+
+- **Section 2.7 (2026-12-03).** The summary heading was numbered 2.9. It is now 2.7. Sections 2.4.5 through 2.4.8 are unchanged.
 
 ## Chapter 4: Scalable Data Pipelines and Feature Management
 
@@ -15,16 +19,19 @@ Errata, 2026-11-10, updated 2026-12-02. Applies to chapters published before the
 ## Chapter 5: Retrieval: Finding Candidates at Scale
 
 - **Section 5.3.1.** Typo corrected ("Searcch").
+- **Section 5.2 (2026-12-03).** The chapter now has the heading 5.2 Rule-Based and Heuristic Retrieval: Popularity, Recency, and Business Rules, placed before 5.2.1. Sections 5.2.1 through 5.2.3 are unchanged.
 
 ## Chapter 6: First-Stage Ranking: From Candidates to a Shortlist
 
 - **Section 6.2.2, XGBRanker example.** The `fit` call now monitors the validation set (`eval_set=[(X_val, y_val)], eval_group=[val_groups]`) rather than the test set, matching the pointwise example in Section 6.2.1 and the companion code. Evaluating on the test set during training lets test data influence model selection.
 - **Section 6.3.1, historical aggregate features.** The text and code snippet were corrected. Aggregates such as a user's average completion rate are computed from the same column as the label. Fitting them on the training rows and then applying them to those same rows puts each row's own label into its features. Training rows now take statistics from an earlier history window, and validation and test rows take statistics from the training window. The companion code applies the same rule: no row's aggregates come from its own window or a later one (see the Chapter 6 design notes).
 - **Section 6.4.3.** The note on the Yambda tutorial's split is now ordinary text rather than an author's note: the tutorial uses the Global Temporal Split (GTS) protocol from the Yambda paper, with 300 days of training data, a 30-minute gap to prevent leakage, and 1 day of test data.
+- **Figure 6.1 (2026-12-03).** The caption prefix is now Figure 6.1:. The rest of the caption is unchanged.
 
 ## Chapter 7: Second-Stage Ranking and Multi-Task Learning
 
 - **Section 7.10.2, artifact handoff.** The pre-computed predictions are now described as two files: `val_predictions.parquet` (validation set), for iterating on value function weights and calibration, and `predictions.parquet` (test set), for reporting the chosen configuration once. The companion code exports both.
+- **Figures 7.1, 7.2, and 7.3 (2026-12-03).** The caption prefixes are now Figure 7.1:, Figure 7.2:, and Figure 7.3:. The rest of each caption is unchanged.
 
 ## Chapter 8: Value Functions: From Scores to Decisions
 
@@ -54,12 +61,14 @@ Errata, 2026-11-10, updated 2026-12-02. Applies to chapters published before the
 - **FIGURE 6 (2026-12-02).** The tokenization figure no longer splits the product title into wire, ##less, head, and ##phones, and it no longer shows hashed ID 8234719283746192837. The title stays Wireless Noise-Cancelling Headphones, tokenized as wireless, noise, -, cancel, ##ling, and headphones. The hashed ID is 8734290157823461029, tokenized as 87, ##34, ##29, ##01, ##578, ##23, ##46, ##10, and ##29. The caption is unchanged.
 - **FIGURE 11 (2026-12-02).** The Uber Eats panel no longer calls the city models factorization machines, and it no longer says the embeddings are reused for search. The panel now says DeepFM, reused for ranking and fraud detection. The Pinterest panel and both caption paragraphs are unchanged.
 - **FIGURE 12 (2026-12-02).** The serve stage and the caption no longer say sub-10ms or under 10 ms. Both now say tens of milliseconds. The rest of the caption, including the production concerns, is unchanged.
+- **Figures 10.1 through 10.12 (2026-12-03).** The caption prefixes FIGURE 1: through FIGURE 12: are now Figure 10.1: through Figure 10.12:. The rest of each caption is unchanged, including the 2026-12-02 wording of Figures 10.6, 10.11, and 10.12.
 
 ## Chapter 11: User Embeddings
 
 - **Sections 11.3 and 11.7 (2026-11-29).** Measured outcomes for learnable item IDs, LightGCN, and user aggregation are no longer stated. The exercises and the companion code record the comparisons. The summary still says to invest in item embeddings first.
 - **FIGURE 6 (2026-12-02).** The caption no longer says the diagram illustrates 1-hop, 2-hop, and 3-hop neighborhoods. It now describes users on the left, articles on the right, and edges for the articles they clicked. The image is unchanged.
 - **FIGURE 7 (2026-12-02).** The caption no longer describes message-passing arrows, and the stray leading bracket is gone. It now says LightGCN keeps an embedding at each layer and that the final embedding averages E0 through E3. The image is unchanged.
+- **Figures 11.1 through 11.7 (2026-12-03).** The caption prefixes are now Figure 11.1: through Figure 11.7:. Figure 11.3 also drops a leftover leading bracket. The 2026-12-02 wording of Figures 11.6 and 11.7 is otherwise unchanged.
 
 ## Chapter 12: Generative AI for Recommender Systems
 
