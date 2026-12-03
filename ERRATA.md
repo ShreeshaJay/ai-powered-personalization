@@ -1,6 +1,6 @@
 # Errata
 
-Errata, 2026-11-10, updated 2026-11-29. Applies to chapters published before the date of each correction; corrected in the republished Chapters 1 (2026-11-18), 4, 5, 6, 7, 8 (again 2026-11-29), 9 (2026-11-29), 10 (again 2026-11-18, 2026-11-28, and 2026-11-29), 11 (2026-11-29), 12 (2026-11-23), 14, 15 (2026-11-29), and 16, and Appendix A (2026-11-18, again 2026-11-23).
+Errata, 2026-11-10, updated 2026-12-02. Applies to chapters published before the date of each correction; corrected in the republished Chapters 1 (2026-11-18), 4, 5, 6, 7, 8 (again 2026-11-29, and 2026-12-02), 9 (2026-11-29), 10 (again 2026-11-18, 2026-11-28, 2026-11-29, and 2026-12-02), 11 (2026-11-29, and 2026-12-02), 12 (2026-11-23), 14, 15 (2026-11-29), and 16, and Appendix A (2026-11-18, again 2026-11-23).
 
 ## Chapter 1: Introduction to Recommender Systems
 
@@ -31,6 +31,7 @@ Errata, 2026-11-10, updated 2026-11-29. Applies to chapters published before the
 - **Section 8.2.3.** Weight configurations should be explored on the validation predictions file (`val_predictions.parquet`), with the test predictions file (`predictions.parquet`) kept for reporting the chosen weights.
 - **Section 8.9.4.** The text now tells the reader to run the end-to-end evaluation on the test set predictions and report the results, with weights fixed in advance and any weight tuning done on the validation predictions. No script in the companion code reports this evaluation automatically.
 - **Section 8.9.5 (2026-11-29).** The tutorial takeaways no longer report measured diversity or ranking effects. The companion code records the MMR sweep, artist pacing beside embedding-based MMR, and the comparison of the full pipeline with the raw model scores.
+- **Figure 8.1 (2026-12-02).** The multi-task outputs no longer read P(like) and P(dislike). The figure and its caption now read P(like|listen) and P(dislike|listen).
 
 ## Chapter 9: Advertising and Retail Media Networks
 
@@ -50,10 +51,15 @@ Errata, 2026-11-10, updated 2026-11-29. Applies to chapters published before the
 - **Section 10.6 (2026-11-18).** The closing paragraph no longer says this section shows what happens when a contrastive objective is added to the domain model. That comparison is in the same appendix; Section 10.6 fine-tunes SBERT on behavioral pairs.
 - **Sections 10.6 and 10.12 (2026-11-28).** Measured outcomes of the contrastive fine-tune are no longer stated in the prose. Section 10.6 now says the companion code trains the encoder on the pairs, scores it on held-out sessions and users, and records the metrics, including the comparison of the saved checkpoint with the zero-shot encoder. The summary says that comparison is in the companion code. The discussion still notes that the zero-shot baseline is strong, that the pairs encode browsing patterns, and that production systems with more interaction data typically see larger gains.
 - **Sections 10.4, 10.5, 10.7, and 10.12 (2026-11-29).** Further measured outcomes are no longer stated. Co-click retrieval no longer calls its results modest. Item2Vec and zero-shot SBERT are described as answering different coverage questions, with both comparisons in the companion code. CLIP-style alignment is described as training for cross-modal matching, a different question from co-listening. The summary points the contrastive-versus-masked-language-modeling comparison to the Appendix on Domain-Specialized Encoders as Sentence-Embedding Models.
+- **FIGURE 6 (2026-12-02).** The tokenization figure no longer splits the product title into wire, ##less, head, and ##phones, and it no longer shows hashed ID 8234719283746192837. The title stays Wireless Noise-Cancelling Headphones, tokenized as wireless, noise, -, cancel, ##ling, and headphones. The hashed ID is 8734290157823461029, tokenized as 87, ##34, ##29, ##01, ##578, ##23, ##46, ##10, and ##29. The caption is unchanged.
+- **FIGURE 11 (2026-12-02).** The Uber Eats panel no longer calls the city models factorization machines, and it no longer says the embeddings are reused for search. The panel now says DeepFM, reused for ranking and fraud detection. The Pinterest panel and both caption paragraphs are unchanged.
+- **FIGURE 12 (2026-12-02).** The serve stage and the caption no longer say sub-10ms or under 10 ms. Both now say tens of milliseconds. The rest of the caption, including the production concerns, is unchanged.
 
 ## Chapter 11: User Embeddings
 
 - **Sections 11.3 and 11.7 (2026-11-29).** Measured outcomes for learnable item IDs, LightGCN, and user aggregation are no longer stated. The exercises and the companion code record the comparisons. The summary still says to invest in item embeddings first.
+- **FIGURE 6 (2026-12-02).** The caption no longer says the diagram illustrates 1-hop, 2-hop, and 3-hop neighborhoods. It now describes users on the left, articles on the right, and edges for the articles they clicked. The image is unchanged.
+- **FIGURE 7 (2026-12-02).** The caption no longer describes message-passing arrows, and the stray leading bracket is gone. It now says LightGCN keeps an embedding at each layer and that the final embedding averages E0 through E3. The image is unchanged.
 
 ## Chapter 12: Generative AI for Recommender Systems
 
