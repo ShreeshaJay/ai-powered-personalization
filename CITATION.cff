@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this book, please cite it as below."
+type: software
+title: "AI-Powered Personalization: An Industry Guide to Building Recommender Systems at Scale"
+authors:
+  - family-names: Jagadeesh
+    given-names: Shreesha
+repository-code: "https://github.com/ShreeshaJay/ai-powered-personalization"
+url: "https://github.com/ShreeshaJay/ai-powered-personalization/blob/main/AI-Powered-Personalization.pdf"
+abstract: >-
+  An industry guide to building recommender systems at scale.
+  First complete edition, November 2026. Chapters 1 to 16 and Appendices A to D.
+license:
+  - MIT
+  - CC-BY-NC-4.0
+version: "2026.11"
+date-released: "2026-11-30"
+preferred-citation:
+  type: book
+  title: "AI-Powered Personalization: An Industry Guide to Building Recommender Systems at Scale"
+  authors:
+    - family-names: Jagadeesh
+      given-names: Shreesha
+  year: 2026
+  month: 11
+  url: "https://github.com/ShreeshaJay/ai-powered-personalization"
+  repository-code: "https://github.com/ShreeshaJay/ai-powered-personalization"
+  license:
+    - CC-BY-NC-4.0

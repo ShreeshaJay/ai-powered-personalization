@@ -68,6 +68,14 @@ While this is not a code-oriented book, there is just enough code within each ch
 
 Corrections to published chapters are listed in [ERRATA.md](ERRATA.md).
 
+## For Instructors
+
+Syllabi, a CPU-only lab guide, and single-week drop-in modules are in [INSTRUCTORS.md](INSTRUCTORS.md). Cite the November 2026 edition with [CITATION.cff](CITATION.cff).
+
+## License
+
+Book prose, the PDF, DOCX files, and figures are licensed under **CC BY-NC 4.0** ([LICENSE-CONTENT.md](LICENSE-CONTENT.md)). Companion code under `code/` is licensed under the **MIT License** ([LICENSE](LICENSE)).
+
 ## 📂 Repository Structure
 
 | Folder | Description |
