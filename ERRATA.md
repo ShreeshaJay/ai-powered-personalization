@@ -69,6 +69,7 @@ Errata, 2026-11-10, updated 2026-12-03. Applies to chapters published before the
 - **FIGURE 6 (2026-12-02).** The caption no longer says the diagram illustrates 1-hop, 2-hop, and 3-hop neighborhoods. It now describes users on the left, articles on the right, and edges for the articles they clicked. The image is unchanged.
 - **FIGURE 7 (2026-12-02).** The caption no longer describes message-passing arrows, and the stray leading bracket is gone. It now says LightGCN keeps an embedding at each layer and that the final embedding averages E0 through E3. The image is unchanged.
 - **Figures 11.1 through 11.7 (2026-12-03).** The caption prefixes are now Figure 11.1: through Figure 11.7:. The Figure 11.3 caption is no longer wrapped in brackets. The 2026-12-02 wording of Figures 11.6 and 11.7 is otherwise unchanged.
+- **Exercise 5 (2026-12-03).** The exercise no longer says to take the SIGIR e-commerce dataset's item vectors from Chapter 7. It now points those vectors to Chapter 5, and it also allows the Yambda item embeddings used in the Chapter 6 and Chapter 7 ranking models. The user embeddings are then added as features to a ranking model. The lift sentence is unchanged.
 
 ## Chapter 12: Generative AI for Recommender Systems
 
